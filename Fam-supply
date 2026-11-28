@@ -1,0 +1,11 @@
+name = input("Enter famers name:")
+quantity = int(input("Enter quantity of milk in litres:"))
+price = int(input("Enter price per litre:"))
+
+Total = price * quantity
+
+print("\n------Famers Supply------")
+print("Famers name:", name)
+print("Quantity:", quantity)
+print("Price:", price)
+print("Total Price:", Total)
